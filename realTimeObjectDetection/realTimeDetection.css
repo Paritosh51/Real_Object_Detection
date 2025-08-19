@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(to right, #4CAF96, #45a049);
+}
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 3em;
+    padding-top: 30px;
+}
+.realTime {
+    height: 600px;
+    width: 700px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 40px auto;
+    position: relative;
+}
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#root{
+    width: 100%;
+    height: 100%;
+}
+video, canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+span {
+    font-size: 40px;
+    color: white;
+}
